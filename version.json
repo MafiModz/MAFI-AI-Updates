@@ -1,6 +1,6 @@
 {
-  "latest_version": "17.4.1",
-  "download_url": "https://github.com/MafiModz/MAFI-AI-Updates/releases/download/v17.4.1/MAFI-V17.4.1-Setup.exe",
-  "release_notes": "MAFI AI Automatic Update System added.",
-  "sha256": "5dec527dc26882aa62b5158953eeb9532c624b81d9a5bf79c07a3d82c82a434e"
+  "latest_version": "17.5.0",
+  "download_url": "https://github.com/MafiModz/MAFI-AI-Updates/releases/download/v17.5.0/MAFI-V17.5.0-Setup.exe",
+  "release_notes": "MAFI AI v17.5.0. New features, improvements and bug fixes.",
+  "sha256": "640e238a91c18b3332c673560ba73a1f8c1ac90f7e1124b34d32e1dbf176ca9bE"
 }
