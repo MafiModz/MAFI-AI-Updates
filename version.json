@@ -1,6 +1,6 @@
 {
-  "latest_version": "17.5.2",
-  "download_url": "https://github.com/MafiModz/MAFI-AI-Updates/releases/download/v17.5.2/MAFI-V17.5.2-Setup.exe",
-  "release_notes": "MAFI AI v17.5.2. New features, improvements and bug fixes.",
-  "sha256": "79b860ca0df2edfc8b3de0a6ae304237515da0df4c9f9361703ee35442ff872a"
+  "latest_version": "17.5.3",
+  "download_url": "https://github.com/MafiModz/MAFI-AI-Updates/releases/download/v17.5.3/MAFI-V17.5.3-Setup.exe",
+  "release_notes": "MAFI AI v17.5.3. Elliot wave and frot print chart added.",
+  "sha256": "15c48a45b1736a078641673f42038c1747b43590fc0d4673cfdaa09864d5680b"
 }
